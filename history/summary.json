@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 264,
-    "timeDay": 198,
-    "timeWeek": 199,
-    "timeMonth": 260,
-    "timeYear": 264,
+    "time": 265,
+    "timeDay": 281,
+    "timeWeek": 210,
+    "timeMonth": 264,
+    "timeYear": 265,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 277,
-    "timeDay": 272,
-    "timeWeek": 286,
-    "timeMonth": 274,
+    "timeDay": 257,
+    "timeWeek": 282,
+    "timeMonth": 277,
     "timeYear": 277,
     "dailyMinutesDown": {
       "2026-11-02": 15
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 313,
-    "timeDay": 322,
-    "timeWeek": 373,
-    "timeMonth": 319,
-    "timeYear": 313,
+    "time": 311,
+    "timeDay": 211,
+    "timeWeek": 352,
+    "timeMonth": 316,
+    "timeYear": 311,
     "dailyMinutesDown": {
       "2026-11-02": 15
     }
@@ -69,9 +69,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 466,
-    "timeDay": 576,
-    "timeWeek": 529,
-    "timeMonth": 493,
+    "timeDay": 464,
+    "timeWeek": 521,
+    "timeMonth": 494,
     "timeYear": 466,
     "dailyMinutesDown": {
       "2026-11-02": 15
@@ -88,11 +88,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 80,
-    "timeDay": 56,
-    "timeWeek": 59,
+    "time": 79,
+    "timeDay": 51,
+    "timeWeek": 58,
     "timeMonth": 78,
-    "timeYear": 80,
+    "timeYear": 79,
     "dailyMinutesDown": {}
   },
   {
@@ -106,11 +106,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 276,
-    "timeDay": 484,
-    "timeWeek": 408,
-    "timeMonth": 284,
-    "timeYear": 276,
+    "time": 278,
+    "timeDay": 376,
+    "timeWeek": 404,
+    "timeMonth": 290,
+    "timeYear": 278,
     "dailyMinutesDown": {
       "2026-11-01": 19
     }
